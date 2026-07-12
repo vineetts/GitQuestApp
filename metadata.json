@@ -1,0 +1,6 @@
+{
+  "name": "GitQuest",
+  "description": "An educational role-playing game to master Git and GitHub with visual, hands-on lessons.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
